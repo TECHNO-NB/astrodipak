@@ -13,9 +13,6 @@ import {
   Moon,
   Sparkles,
   ArrowRight,
-  Facebook,
-  Instagram,
-  Youtube,
   Quote,
   Award,
   Users,
@@ -25,6 +22,34 @@ import {
 } from "lucide-react";
 import Image from "next/image";
 import { Hero } from "@/components/Hero";
+
+
+
+import {
+  Facebook,
+  Instagram,
+  Youtube,
+} from "lucide-react";
+
+import { FaTiktok } from "react-icons/fa";
+
+const socialLinks = [
+  {
+    name: "Facebook",
+    Icon: Facebook,
+    href: "https://www.facebook.com/share/1UxfSX6eEt/",
+  },
+  {
+    name: "TikTok",
+    Icon: FaTiktok,
+    href: "https://www.tiktok.com/@astro.dipak?_r=1&_t=ZS-9CXkilvoHdm",
+  },
+  {
+    name: "YouTube",
+    Icon: Youtube,
+    href: "https://youtube.com/@astrodipakg?si=h7wpStTa4pc7qSfj",
+  },
+];
 
 const App: React.FC = () => {
   return (
@@ -391,7 +416,11 @@ const Contact: React.FC = () => {
                   },
                   {
                     icon: <Phone className="h-5 w-5" />,
-                    text: "+977-985-704-XXXX",
+                    text: "+977-9740302773",
+                  },
+                  {
+                    icon: <Phone className="h-5 w-5" />,
+                    text: "+977-9857046698",
                   },
                   {
                     icon: <Mail className="h-5 w-5" />,
@@ -421,19 +450,20 @@ const Contact: React.FC = () => {
                 Follow Us
               </h3>
               <div className="flex space-x-4">
-                {[Facebook, Instagram, Youtube, MessageCircle].map(
-                  (Icon, idx) => (
-                    <motion.a
-                      key={idx}
-                      href="#"
-                      whileHover={{ y: -5, scale: 1.1 }}
-                      className="h-12 w-12 rounded-full bg-amber-100 flex items-center justify-center text-amber-600 hover:bg-amber-200 transition-colors"
-                    >
-                      <Icon className="h-6 w-6" />
-                    </motion.a>
-                  ),
-                )}
-              </div>
+  {socialLinks.map(({ name, Icon, href }) => (
+    <motion.a
+      key={name}
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={name}
+      whileHover={{ y: -5, scale: 1.1 }}
+      className="h-12 w-12 rounded-full bg-amber-100 flex items-center justify-center text-amber-600 hover:bg-amber-200 transition-colors"
+    >
+      <Icon className="h-6 w-6" />
+    </motion.a>
+  ))}
+</div>
             </div>
           </motion.div>
 

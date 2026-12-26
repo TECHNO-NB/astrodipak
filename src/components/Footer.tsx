@@ -1,3 +1,4 @@
+// @ts-nocheck
 'use client'
 
 import React, { useEffect, useRef } from 'react';
@@ -23,10 +24,27 @@ import {
   Home,
   MessageCircle
 } from 'lucide-react';
+import Image from 'next/image';
+import whatsapp  from "@/../public/whatsapp.png"
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="bg-gray-900 text-white py-12 px-4 sm:px-6 lg:px-8">
+    <footer className="relative bg-gray-900 text-white py-12 px-4 sm:px-6 lg:px-8">
+       <div className="fixed bottom-6 right-6 z-50">
+        <a
+          href="https://wa.me/9779740302773"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="block transition-transform hover:scale-110 active:scale-95"
+        >
+          <div className="absolute inset-0 bg-green-500 rounded-full animate-ping opacity-20"></div>
+          <Image
+            src={whatsapp}
+            alt="WhatsApp Support"
+            className="w-10 h-10 drop-shadow-lg relative z-10"
+          />
+        </a>
+      </div>
       <div className="max-w-7xl mx-auto">
         <div className="grid md:grid-cols-4 gap-8">
           <div>
@@ -66,7 +84,7 @@ export const Footer: React.FC = () => {
               Tilottama 32907, Nepal
             </p>
             <p className="text-gray-400 text-sm mt-2">
-              📞 +977-985-704-XXXX
+              📞 +977-9740302773
             </p>
           </div>
         </div>

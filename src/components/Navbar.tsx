@@ -1,6 +1,8 @@
+// @ts-nocheck
 'use client'
 import React, { useEffect, useRef } from 'react';
 import { motion, useAnimation, useInView } from 'framer-motion';
+import logo from "@/../public/logo.jpeg"
 
 
 import Image from 'next/image';

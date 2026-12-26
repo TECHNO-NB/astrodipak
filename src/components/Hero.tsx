@@ -1,3 +1,4 @@
+// @ts-nocheck
 'use client'
 import React from 'react';
 import { motion } from 'framer-motion';
@@ -138,9 +139,11 @@ export const Hero: React.FC = () => {
 
             <div className="absolute inset-0 bg-linear-to-tr from-amber-400/15 to-orange-400/10 z-10" />
             <Image
-              src={"/landingpageimg.png"}
+              src={"/astrodipakbg.jpeg"}
               alt="ज्योतिष परामर्श"
-              className="w-full h-full object-content"
+              width={1000}
+              height={100}
+              className="w-full h-full object-cover"
               priority
             />
             <div className="absolute inset-0 bg-linear-to-t from-black/20 via-transparent to-transparent" />
