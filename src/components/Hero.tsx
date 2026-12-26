@@ -19,7 +19,7 @@ export const Hero: React.FC = () => {
   return (
     <section
       id="home"
-      className="relative pt-32 pb-20 px-4 sm:px-6 lg:px-8 min-h-screen flex items-center overflow-hidden"
+      className="relative pt-32 pb-20 px-4 sm:px-6 lg:px-8 min-h-screen max-w-screen flex items-center overflow-hidden"
     >
       {/* Background with Nepali-inspired pattern */}
       <div className="absolute inset-0 -z-10">
